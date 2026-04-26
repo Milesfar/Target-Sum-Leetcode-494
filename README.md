@@ -1,2 +1,1 @@
-# Target-Sum-Leetcode-494
-Quiz 4 Problem 2
+Within a given amount of numbers in the input, there is a given target needed to make with the numbers using only addition and negative within each number. However, there are sometimes multiple ways depending on the numbers so the code provides a way to determine every possible outcome within the array to get the target score and return the output for how many times the outcome is successful.
